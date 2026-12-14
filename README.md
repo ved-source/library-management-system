@@ -1,4 +1,4 @@
-# Library Management System (C++ & SQLite3 Flagship Implementation)
+# Library Management System (C++ & SQLite3)
 
 A clean and modular C++ implementation of a **Library Management System** demonstrating advanced OOP concepts, design patterns, and automated database persistence.
 
